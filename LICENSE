@@ -1,18 +1,19 @@
-CELER III NITY HYBRID CORE (C.III.N.H.C.) BLACK BOX ENGINE - PROPRIETARY EVALUATION LICENSE
-Copyright (c) 2026 Fejes Istvan (Morphsec88). All Rights Reserved.
+# CELER III NITY HYBRID CORE 2 (C.III.N.H.C2) BLACK BOX ENGINE - PROPRIETARY EVALUATION LICENSE
 
-1. GRANT OF EVALUATION LICENSE
-Permission is hereby granted, free of charge, to any person obtaining a copy of the compiled native binary executable ("controller.exe"), launcher ("START_BLACKBOX.bat"), and associated demonstration materials (the "Software"), solely for the purpose of evaluating, testing, and verifying the functional performance of the Software on local systems.
+**Copyright (c) 2026 Fejes Istvan (Morphsec88). All Rights Reserved.**
 
-2. STRICT RESTRICTIONS
+## 1. GRANT OF EVALUATION LICENSE
+Permission is hereby granted, free of charge, to any person obtaining a copy of the compiled native binary executable (`C3NHC2_BlackBox.exe`) and associated demonstration materials (the "Software"), solely for the purpose of evaluating, testing, and verifying the functional performance of the Software on local systems.
+
+## 2. STRICT RESTRICTIONS
 You are expressly prohibited from:
-(a) Reverse engineering, decompiling, disassembling, or attempting to derive the source code, internal coordination tables, relational algorithms, or proprietary data structures of the Software;
-(b) Modifying, adapting, translating, or creating derivative works based upon the Software;
-(c) Selling, renting, leasing, sublicensing, or using the Software for any commercial or production purpose without a separate written commercial license agreement from Morphsec88;
-(d) Removing or altering any proprietary notices, labels, or cryptographic signatures contained within the Software or its generated output packages.
+- **(a)** Reverse engineering, decompiling, disassembling, or attempting to derive the source code, internal coordination tables, relational algorithms, or proprietary data structures of the Software;
+- **(b)** Modifying, adapting, translating, or creating derivative works based upon the Software;
+- **(c)** Selling, renting, leasing, sublicensing, or using the Software for any commercial or production purpose without a separate written commercial license agreement from Morphsec88;
+- **(d)** Removing or altering any proprietary notices, labels, or cryptographic signatures contained within the Software or its generated output packages.
 
-3. INTELLECTUAL PROPERTY
-All title, ownership rights, and intellectual property rights in and to the Software, its underlying algorithms, coordination architectures, and generated file formats (.c3nhc / .bmp) remain the exclusive property of Fejes Istvan (Morphsec88).
+## 3. INTELLECTUAL PROPERTY
+All title, ownership rights, and intellectual property rights in and to the Software, its underlying algorithms, coordination architectures, and generated file formats (`.png` / `.c3key`) remain the exclusive property of Fejes Istvan (Morphsec88).
 
-4. DISCLAIMER OF WARRANTY
+## 4. DISCLAIMER OF WARRANTY
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
