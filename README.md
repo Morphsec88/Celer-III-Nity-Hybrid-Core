@@ -16,6 +16,16 @@
 
 ---
 
+## Output Size & Entropy Behavior
+
+During Black Box evaluation, output container sizes naturally vary depending on the information entropy of the source file and the selected operating mode:
+
+- **Split-Channel Delivery (Mode 2):** When the rule bank is pre-installed on the receiver side, the transmitted visual peak (`pyramid_peak.png`) remains extremely compact (typically a few kilobytes), regardless of the original file's compression state.
+- **Uncompressed / Low-Entropy Inputs (Mode 1):** Raw or structured files (e.g., `.bmp`, `.wav`, `.txt`, raw binaries) contain structural redundancy, allowing the standalone hybrid container (`hybrid_single.png`) to achieve significant size reduction.
+- **Pre-Compressed / High-Entropy Inputs (Mode 1):** Files that are already heavily compressed (e.g., `.mp4`, `.zip`, `.png`) exhibit near-random byte distribution. Preserving 100% deterministic reversibility across all layers requires storing full structural reconstruction metadata, which may result in a standalone output container larger than the original input.
+
+---
+
 ## Black Box Verification Instructions
 
 1. **Input Preparation:** Place a single test file (e.g., `.mp4`, `.avi`, `.png`, `.wav`, `.zip`, or binary) inside the `bemenet/` directory.
