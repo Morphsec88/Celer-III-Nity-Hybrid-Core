@@ -1,0 +1,22 @@
+# CELER III NITY HYBRID CORE 2 (C.III.N.H.C2) MILITARY VAULT - PROPRIETARY EVALUATION LICENSE
+
+**Copyright (c) 2026 Fejes Istvan (Morphsec88). All Rights Reserved.**
+
+## 1. GRANT OF EVALUATION LICENSE
+Permission is hereby granted, free of charge, to any person or organization obtaining a copy of the compiled native binary executable (`C3_Military_Vault.exe`) and associated documentation (the "Software"), solely for the purpose of evaluating, testing, and verifying the functional and cryptographic performance of the Software on local systems.
+
+## 2. STRICT RESTRICTIONS
+You are expressly prohibited from:
+- **(a)** Reverse engineering, decompiling, disassembling, or attempting to derive the source code, cryptographic key-derivation pipelines, visual pyramid layering, or proprietary data structures of the Software;
+- **(b)** Modifying, adapting, translating, or creating derivative works based upon the Software;
+- **(c)** Selling, renting, leasing, sublicensing, or deploying the Software for any commercial, enterprise, or production purpose without a separate written commercial license agreement from Fejes Istvan (Morphsec88);
+- **(d)** Removing or altering any proprietary notices, labels, or HMAC/cryptographic signatures contained within the Software or its generated vault packages (`military_peak.png` / `military_vault.c3key`).
+
+## 3. INTELLECTUAL PROPERTY
+All title, ownership rights, and intellectual property rights in and to the Software, its underlying algorithms, layer-aware pyramid architectures, and generated vault formats remain the exclusive property of Fejes Istvan (Morphsec88).
+
+## 4. COMMERCIAL LICENSING & NDA SOURCE AUDITS
+Commercial licensing, enterprise integration, and full source-code audits under a mutually executed Non-Disclosure Agreement (NDA) are available upon request. Please contact Fejes Istvan (Morphsec88) directly via GitHub for licensing inquiries.
+
+## 5. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
