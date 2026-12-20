@@ -1,4 +1,0 @@
-Author: Fejes Istvan (Morphsec88)
-Date: 2026-12-19 17:43 CET
-Document: AUTHORSHIP_SPEC_Morphsec88.txt
-SHA-256: fe8822444969b0d8851e71b92642f9afb6671d471593301a0bcd56b74bcbc9df
