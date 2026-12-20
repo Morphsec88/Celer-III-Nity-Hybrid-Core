@@ -1,0 +1,19 @@
+====================================================================
+C.III.N.H.C2 - CRYPTOGRAPHIC AUTHORSHIP & SPECIFICATION PROOF
+====================================================================
+Author & Architect : Fejes Istvan (Morphsec88)
+Timestamp          : 2026-12-20 02:25 CET
+System Name        : Celer III Nity Hybrid Core 2 (C.III.N.H.C2)
+--------------------------------------------------------------------
+1. Full Technical & Mathematical Specification Document (Private Vault):
+   File   : C3NHC2_FULL_TECHNICAL_SPEC_Morphsec88.md
+   SHA256 : 6ea4f6b63ab405d4277a2fbe64470a8fdc151caab08d2277344ca4231f0bf860
+
+2. Compiled Native Black Box Executable (Public Evaluation Binary):
+   File   : C3NHC2_BlackBox.exe
+   SHA256 : 3a0824be27ecb35dd49188ab1744e7cb384d155955bbd8631dce569155b57b84
+--------------------------------------------------------------------
+Notice: The SHA-256 digest above serves as an immutable cryptographic
+commitment proving prior creation and authorship of the full C.III.N.H.C2
+architecture by Fejes Istvan (Morphsec88) as of 2026-12-20.
+====================================================================
