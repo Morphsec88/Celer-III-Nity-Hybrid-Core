@@ -1,22 +1,25 @@
-# C.III.N.H.C2 — Military Vault Edition (Authenticated Black Box)
+# C.III.N.H.C2 — Military Vault Edition (AES-256-GCM Authenticated Black Box)
 
 * **Author & Architect:** Fejes Istvan (Morphsec88)
 * **Target Binary:** `C3_Military_Vault.exe`
-* **Binary SHA-256:** `4a91550e34e45e53753d50c4aacf370f3f8ad90b65f0f502efd268cf862d7e99`
+* **Binary SHA-256:** `076c3363f942581c06a6457015f97f8dc794f1748cbbb953b4f2d4db7da040ce`
 * **Timestamp:** 2026-12-20 (CET)
 
 ---
 
 ## Architecture & Security Design Concept
 
-**C.III.N.H.C2 Military Vault** is the security-hardened, layer-aware evolution of the split-channel visual pyramid architecture, designed for authenticated dual-channel encapsulation of sensitive and high-entropy payloads (such as `.mp4` video streams, archives, and confidential binaries):
+**C.III.N.H.C2 Military Vault** is the enterprise- and military-grade, layer-aware evolution of the split-channel visual pyramid architecture, engineered for authenticated dual-channel encapsulation of sensitive and high-entropy payloads (such as `.mp4` video streams, archives, and confidential binaries):
 
-* **Authenticated Cryptographic Pipeline:** Combines high-iteration key stretching (`PBKDF2-HMAC-SHA256`), a non-repeating counter-mode keystream (`CTR`), passphrase-dependent visual color-zone shifting, and pre-decryption `HMAC-SHA256` integrity verification.
+* **NIST / FIPS Standard AES-256-GCM (AEAD) + Dual-Seal Authentication:**
+  * Derives independent 256-bit Encryption and Authentication keys via **OWASP-compliant `PBKDF2-HMAC-SHA256` (600,000 iterations + 128-bit random salt)**.
+  * Encrypts the payload using hardware-accelerated **`AES-256-GCM`** (96-bit random nonce + 128-bit authentication tag) with the original file extension cryptographically bound as Associated Data (`AAD`).
+  * Applies a passphrase-dependent visual color-zone shift (`Z_M5`) and seals the entire split-channel package with an outer **`HMAC-SHA256`** signature.
 * **Layer-Aware Stream Processing:** Every pyramid tier dynamically adapts to encrypted/high-entropy streams, eliminating data inflation on pre-compressed files while preserving 100% bit-exact reversibility.
 * **Dual-Channel Physical Separation:** Splits the sealed payload into two interdependent artifacts:
   * `kimenet/military_peak.png` — Compact visual peak key (~1–175 KB).
   * `adatbank/military_vault.c3key` — Encrypted and authenticated pyramid container.
-* **Zero-Trust Tamper Protection:** Any wrong passphrase or single-bit modification in either artifact immediately aborts reconstruction prior to decoding.
+* **Zero-Trust Tamper Protection:** Any wrong passphrase, extension mismatch, or single-bit modification in either artifact immediately aborts reconstruction prior to decoding.
 
 ---
 
@@ -46,6 +49,6 @@
 
 ## Operational & Distribution Notice
 
-* **Raw File Transmission Only:** Always transmit `military_peak.png` as an uncompressed file/document. Re-compressing the image via chat photo compression alters pixel color coordinates and triggers an `HMAC-SHA256` verification failure.
+* **Raw File Transmission Only:** Always transmit `military_peak.png` as an uncompressed file/document. Re-compressing the image via chat photo compression alters pixel color coordinates and triggers an `HMAC-SHA256` / `AES-GCM` verification failure.
 * **Closed Evaluation Binary:** Core engine internals are compiled into a standalone native binary (`C3_Military_Vault.exe`) for closed Black Box evaluation.
 * **Open-Source Transition Rights:** Please note that the author (**Fejes Istvan / Morphsec88**) reserves the full right and sole discretion to transition this system and its architecture into an open, public repository at any time.
