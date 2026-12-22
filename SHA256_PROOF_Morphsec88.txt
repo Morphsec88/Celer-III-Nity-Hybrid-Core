@@ -1,0 +1,18 @@
+================================================================================
+CELER III NITY HYBRID CORE 3 (C.III.N.H.C.3) - CRYPTOGRAPHIC PROOF OF AUTHORSHIP
+================================================================================
+Author & Architect:  Fejes Istvan (Morphsec88)
+Release Timestamp:   2026-12-22 (CET)
+
+1. COMPILED BLACK-BOX BINARY EXECUTABLE:
+   File:    C3NHC3_BlackBox.exe
+   SHA-256: 2dc82ba3a010bd24afa5325d3133053f893e0b59f4cab3c567682a2b80cc2b2a
+
+2. FULL INTERNAL TECHNICAL SPECIFICATION & ARCHITECTURE (PRIVATELY HELD):
+   File:    C_III_N_H_C_3_TELJES_MUKODESI_LEIRAS_PRIVAT.txt
+   SHA-256: 50eb18fb992b58d2053b9f90d41f790c97e6c21921bf88e0b1c3c06068a66683
+
+Verification Note:
+Any party holding the confidential technical specification can verify its
+authenticity and prior-art timestamp against the SHA-256 digest above.
+================================================================================
